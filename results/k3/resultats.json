@@ -1,0 +1,53 @@
+{
+  "n_meals": 1391,
+  "n_participants": 45,
+  "meals_per_participant_median": 33.0,
+  "status_counts_participants": {
+    "Prédiabète": 16,
+    "Normoglycémique": 15,
+    "DT2": 14
+  },
+  "k": 3,
+  "k_selected_by_criterion": 2,
+  "cluster_sizes": [
+    761,
+    506,
+    124
+  ],
+  "silhouette_dtw_kmeans": 0.3551289920996249,
+  "silhouette_euclid_kmeans_on_dtw": 0.34394218128966675,
+  "ari_dtw_vs_euclid": 0.4681885860836644,
+  "bootstrap_n": 100,
+  "bootstrap_ari_median": 0.6319255378212898,
+  "bootstrap_ari_ci95": [
+    0.20023618478906552,
+    0.8821182448593538
+  ],
+  "bootstrap_jaccard_mean_per_cluster": [
+    0.765,
+    0.676,
+    0.745
+  ],
+  "kruskal_p_features": {
+    "iauc": 4.0721177165408414e-228,
+    "peak_delta": 8.81623862106336e-189,
+    "time_to_peak": 4.733132407827321e-41,
+    "delta_120": 2.5007360042185976e-212,
+    "baseline": 5.898029433987813e-07
+  },
+  "status_chi2": {
+    "chi2": 177.48465966496696,
+    "dof": 4.0,
+    "p_value": 2.5863850586870284e-37,
+    "cramers_v": 0.252581680395423
+  },
+  "status_cramers_v_participant_permutation_p": 0.0001999600079984003,
+  "severity_vs_hba1c_spearman": [
+    0.7624120537537903,
+    1.1623068513029361e-09
+  ],
+  "within_participant_dominant_share": 0.6096317287888612,
+  "within_participant_dominant_share_null": 0.5625793189890501,
+  "within_participant_p": 0.0004997501249375312,
+  "carbs_vs_iauc_spearman": 0.3129716211679604
+}
