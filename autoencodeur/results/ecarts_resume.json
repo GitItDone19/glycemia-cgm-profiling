@@ -1,0 +1,58 @@
+{
+  "2": {
+    "k": 2,
+    "accord_pct": 80.7332854061826,
+    "n_desaccords": 268,
+    "ari": 0.3608760826762036,
+    "nmi": 0.2543247618699627,
+    "certitude_gmm_accord_mediane": 0.9982872605323792,
+    "certitude_gmm_desaccord_mediane": 0.9683009386062622,
+    "silhouette_dtw_accord_mediane": 0.5776906661777694,
+    "silhouette_dtw_desaccord_mediane": 0.31903273848441205,
+    "p_certitude": 1.9559150678657944e-11,
+    "p_silhouette": 1.0137383068161297e-51,
+    "taux_desaccord_par_type_repas": {
+      "Collation": 0.15979381443298968,
+      "Déjeuner": 0.19148936170212766,
+      "Dîner": 0.17094017094017094,
+      "Petit-déjeuner": 0.22695035460992907
+    },
+    "taux_desaccord_par_statut": {
+      "Normoglycémique": 0.1371308016877637,
+      "DT2": 0.26932668329177056,
+      "Prédiabète": 0.18410852713178294
+    },
+    "p_desaccord_vs_statut": 4.135233944203312e-06,
+    "ari_dtw_vs_ae": 0.3608760826762036,
+    "ari_dtw_vs_euclid": 0.9036274189374185,
+    "ari_euclid_vs_ae": 0.38333637612968235
+  },
+  "3": {
+    "k": 3,
+    "accord_pct": 61.2508986340762,
+    "n_desaccords": 539,
+    "ari": 0.21918747397063942,
+    "nmi": 0.2721268289257666,
+    "certitude_gmm_accord_mediane": 0.9979546070098877,
+    "certitude_gmm_desaccord_mediane": 0.9966372847557068,
+    "silhouette_dtw_accord_mediane": 0.42593848417257163,
+    "silhouette_dtw_desaccord_mediane": 0.3605856142969258,
+    "p_certitude": 0.007713058538928316,
+    "p_silhouette": 1.1945519153962612e-07,
+    "taux_desaccord_par_type_repas": {
+      "Collation": 0.28350515463917525,
+      "Déjeuner": 0.4728132387706856,
+      "Dîner": 0.3561253561253561,
+      "Petit-déjeuner": 0.375886524822695
+    },
+    "taux_desaccord_par_statut": {
+      "Normoglycémique": 0.25316455696202533,
+      "DT2": 0.543640897755611,
+      "Prédiabète": 0.38953488372093026
+    },
+    "p_desaccord_vs_statut": 1.6885269786291374e-17,
+    "ari_dtw_vs_ae": 0.21918747397063942,
+    "ari_dtw_vs_euclid": 0.4681885860836644,
+    "ari_euclid_vs_ae": 0.1769238597232279
+  }
+}

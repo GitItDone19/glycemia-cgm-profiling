@@ -1,0 +1,58 @@
+{
+  "2": {
+    "config": {
+      "latent_dim": 8,
+      "channels": 32,
+      "lr": 0.003,
+      "n_components": 2,
+      "covariance_type": "diag",
+      "val_mse": 0.0028440063353627,
+      "silhouette_dtw": 0.375082328955248,
+      "seed_ari": 0.8170087234499307,
+      "bic": 15505.85612043764,
+      "ari_vs_dtw_kmeans": 0.4341527208551858
+    },
+    "bootstrap_ari_median": 0.7302394256165222,
+    "bootstrap_ari_ci95": [
+      0.5183905931026769,
+      0.8545307871588094
+    ],
+    "bootstrap_jaccard_mean_per_cluster": [
+      0.897,
+      0.802
+    ],
+    "cluster_sizes": [
+      915,
+      476
+    ]
+  },
+  "3": {
+    "config": {
+      "latent_dim": 8,
+      "channels": 32,
+      "lr": 0.003,
+      "n_components": 3,
+      "covariance_type": "full",
+      "val_mse": 0.0028440063353627,
+      "silhouette_dtw": 0.288221779512595,
+      "seed_ari": 0.5602580760855114,
+      "bic": 702.570651741179,
+      "ari_vs_dtw_kmeans": 0.2343850236679788
+    },
+    "bootstrap_ari_median": 0.6036389485057028,
+    "bootstrap_ari_ci95": [
+      0.26155459946482695,
+      0.7230855936999945
+    ],
+    "bootstrap_jaccard_mean_per_cluster": [
+      0.509,
+      0.789,
+      0.673
+    ],
+    "cluster_sizes": [
+      115,
+      802,
+      474
+    ]
+  }
+}
