@@ -1,0 +1,50 @@
+{
+  "n_personnes": 30,
+  "n_courbes": 157,
+  "n_courbes_ecartees": 19,
+  "diagnostics": {
+    "non-diabetic": 20,
+    "pre-diabetic": 7,
+    "diabetic": 3
+  },
+  "accord_entre_methodes": {
+    "ari_desc_vs_dtw_k2": 1.0,
+    "ari_ae_vs_desc_k2": 0.8442880947972597,
+    "ari_ae_vs_dtw_k2": 0.8442880947972597,
+    "ari_desc_vs_dtw_k3": 0.41282000992189394,
+    "ari_ae_vs_desc_k3": 0.3249021038675396,
+    "ari_ae_vs_dtw_k3": 0.17764758731703664
+  },
+  "plafond_severite_vs_clinique": {
+    "SSPG": {
+      "spearman": 0.4917293233082706,
+      "p": 0.027658227513046127
+    },
+    "A1C": {
+      "spearman": 0.17485353098903325,
+      "p": 0.373499135276664
+    },
+    "BMI": {
+      "spearman": 0.39105278746317074,
+      "p": 0.032614951501165924
+    }
+  },
+  "transfert_cgmacros": {
+    "spearman_SSPG": {
+      "rho": 0.7200621457866563,
+      "p": 0.0003435281755870196
+    },
+    "spearman_A1C": {
+      "rho": 0.2744004476716195,
+      "p": 0.1576308346582602
+    },
+    "mannwhitney_p_dysglycemie": 0.020773555899705518,
+    "part_repas_forts_par_diagnostic": {
+      "Diabète": 0.6,
+      "Non diabétique": 0.092,
+      "Prédiabète": 0.269
+    },
+    "part_globale_repas_forts": 0.18471337579617833
+  },
+  "n_bootstrap": 200
+}
